@@ -36,6 +36,19 @@ body {
     z-index: -1;
 }
 
+.navbar {
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 10px;
+  
+}
+.navbar button {
+  padding: 10px;
+  margin: 3px 10px;
+  color: white;
+  background: none;
+}
+ 
 .card {
     background-color: rgba(0, 0, 0, 0.85); /* Slightly transparent black */
     backdrop-filter: blur(5px);
